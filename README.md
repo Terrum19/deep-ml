@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 0 problems · 0 labs · 1 math · 4 intuition
+**6** solved · 1 problems · 0 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://Terrum19.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Find the Best Gini-Based Split for a Binary Decision Tree](https://www.deep-ml.com/problems/138) | medium | 2026-12-05 | [solution](problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree) |
 
 ## Math
 

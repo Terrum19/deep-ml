@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:52:36.844Z",
+  "generated_at": "2026-12-05T16:52:39.240Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -63,6 +63,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-02T18:47:08.920Z",
       "last_pushed_at": "2026-12-02T18:47:08.920Z"
+    },
+    "problem:138": {
+      "kind": "problem",
+      "id": "138",
+      "title": "Find the Best Gini-Based Split for a Binary Decision Tree",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/138",
+      "path": "problems/0138-find-the-best-gini-based-split-for-a-binary-decision-tree",
+      "first_solved_at": "2026-12-05T16:51:01.669Z",
+      "last_pushed_at": "2026-12-05T16:51:01.669Z",
+      "language": "python",
+      "lines": 76
     }
   }
 }
